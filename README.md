@@ -16,6 +16,19 @@ A KDE Plasma 6 widget for chatting with a local [Ollama](https://ollama.com) mod
   ollama pull qwen3:4b-instruct
   ```
 
+## Set up with an AI assistant
+
+If you use an AI agent that can run commands on your computer (for example Claude Code), paste this prompt. It handles everything: installing Ollama, choosing a model that suits your hardware, testing its speed, and adding the widget to your tray.
+
+```text
+Set up the Ollama Chat KDE Plasma widget on this computer by following
+https://raw.githubusercontent.com/Satyam085/plasma-ollama-chat/main/AGENT_SETUP.md
+step by step. Check my hardware first and recommend a model. Ask me before
+anything that needs sudo, downloads more than 1 GB, or restarts the panel.
+```
+
+The full instructions it follows are in [AGENT_SETUP.md](AGENT_SETUP.md), including fixes for common problems such as slow replies or slow downloads.
+
 ## Install
 
 **From the KDE Store:** right-click the panel → *Add or Manage Widgets* → *Get New Widgets* → *Download New Plasma Widgets*, then search for **Ollama Chat**.
